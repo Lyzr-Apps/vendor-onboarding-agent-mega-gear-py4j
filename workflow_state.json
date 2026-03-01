@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "vendor_onboarding_agent": {
+      "agent_id": "69a41700c624d66f1359bd40",
+      "name": "Vendor Onboarding Agent",
+      "type": "single"
+    }
+  }
+}

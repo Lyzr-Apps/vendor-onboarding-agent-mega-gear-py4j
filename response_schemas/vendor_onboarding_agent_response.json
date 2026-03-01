@@ -1,0 +1,46 @@
+{
+  "agent_name": "Vendor Onboarding Agent",
+  "agent_id": "69a41700c624d66f1359bd40",
+  "description": "Processes vendor submissions end-to-end: extracts data from uploaded documents, validates GST/PAN/IFSC formats, checks missing fields, calls SAP OData API for duplicate detection, assigns risk level, makes approval decision, and triggers SAP vendor creation if approved.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "vendor_name": "string",
+    "risk_level": "string",
+    "decision": "string",
+    "reason": "string",
+    "vendor_id": "string",
+    "confidence_score": "number",
+    "validation_details": {
+      "gst_valid": "boolean",
+      "pan_valid": "boolean",
+      "ifsc_valid": "boolean",
+      "bank_valid": "boolean"
+    },
+    "missing_fields": [
+      "string"
+    ],
+    "duplicate_found": "boolean",
+    "extracted_from_document": "boolean"
+  },
+  "example_response": {
+    "vendor_name": "sample string",
+    "risk_level": "sample string",
+    "decision": "sample string",
+    "reason": "sample string",
+    "vendor_id": "sample",
+    "confidence_score": 0,
+    "validation_details": {
+      "gst_valid": false,
+      "pan_valid": false,
+      "ifsc_valid": false,
+      "bank_valid": false
+    },
+    "missing_fields": [
+      "sample string"
+    ],
+    "duplicate_found": false,
+    "extracted_from_document": false
+  }
+}

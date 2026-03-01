@@ -1,0 +1,23 @@
+{
+  "agent_name": "Vendor Onboarding Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "vendor_name": "string",
+    "risk_level": "string (Low|Medium|High)",
+    "decision": "string (Approved|Review|Rejected)",
+    "reason": "string",
+    "vendor_id": "string|null",
+    "confidence_score": "number (0-100)",
+    "validation_details": {
+      "gst_valid": "boolean",
+      "pan_valid": "boolean",
+      "ifsc_valid": "boolean",
+      "bank_valid": "boolean"
+    },
+    "missing_fields": "string[]",
+    "duplicate_found": "boolean",
+    "extracted_from_document": "boolean"
+  }
+}

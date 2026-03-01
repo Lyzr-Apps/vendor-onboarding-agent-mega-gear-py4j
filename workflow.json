@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Vendor Submission",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "vendor_onboarding_agent",
+      "type": "Agent",
+      "label": "Vendor Onboarding Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Onboarding Decision",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "vendor_onboarding_agent"
+    },
+    {
+      "source": "vendor_onboarding_agent",
+      "target": "output_node"
+    }
+  ]
+}
